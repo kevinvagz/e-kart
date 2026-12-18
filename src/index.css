@@ -1,9 +1,9 @@
 .ekart-navbar {
-  background-color: #b892a3;
+  background-color: #4f3b44c5;
 }
 
 body {
-  background-image: linear-gradient(90deg, #39cbfb 0%, #1e4ea8 55%, #0a194d 100%);
+  background-image: linear-gradient(90deg, #004156 0%, #1e4ea8 55%, #0a194d 100%);
   background-attachment: fixed;
 }
 
@@ -14,4 +14,60 @@ body {
   --bs-primary-rgb: 165, 136, 149;
   --bs-primary-bg: #a58895;
   --bs-primary-border: #a58895;
+}
+
+.table {
+  --bs-table-bg: #ecf9ff;
+  --bs-table-color: #212529;
+}
+
+.btn-outline-danger {
+  color: #dc3545;
+  border-color: #dc3545;
+  background-color: transparent;
+}
+
+.btn-outline-danger:hover {
+  color: #ffffff;
+  background-color: #f92c3d;
+  border-color: #dc3545;
+}
+
+.table {
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: 0.55rem;
+  overflow: hidden;
+}
+
+.table {
+  --bs-table-bg: #bbbbbb;
+  --bs-table-color: #212529;
+  --bs-border-color: #bec5cb;
+}
+
+.ekart-footer {
+  background-color: #071329; /* Swap to #000000 for pure black, or tweak in DevTools */
+  color: #ffffff;
+  /* border-top: 1px solid rgba(255, 255, 255, 0.15); */
+}
+
+.back-to-top-btn {
+  width: 100%;
+  background-color: #0e203f;
+  color: rgba(255, 255, 255, 0.85);
+  border: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 12px 0;
+  font-size: 21px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.back-to-top-btn:hover {
+  background-color: #162e59;
+  color: #ffffff;
 }

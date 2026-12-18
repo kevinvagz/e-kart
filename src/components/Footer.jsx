@@ -2,16 +2,23 @@ import { Link } from "react-router-dom"
 
 
 
-
-
 function Footer() {
 
-
+  const scrollToTop = () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' })
+  }
 
 
   return (
     <>
-      <div className='d-flex justify-content-center align-items-center bg-primary'
+
+     <button onClick={scrollToTop} className='back-to-top-btn'>
+        <i className="fa-solid fa-angle-up me-2"></i>Back to Top
+      </button>
+
+       {/* your existing footer columns stay unchanged */}
+
+      <div className='d-flex justify-content-center align-items-center ekart-footer'
         style={{ height: '260px', width: '100%' }}
       >
 

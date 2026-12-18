@@ -2,12 +2,18 @@
 import { Col, Row } from 'react-bootstrap';
 import Button from 'react-bootstrap/Button';
 import Card from 'react-bootstrap/Card';
+//
 import useFetch from '../hooks/useFetch';
+import { useDispatch } from 'react-redux';
+import { addToWishListItem } from '../redux/wishlistSlice';
+import { addToCart } from '../redux/cartSlice';
+
 
 function Home() {
 
   const allProducts = useFetch('https://fakestoreapi.com/products');
   console.log("All products: ", allProducts);
+  const dispatch = useDispatch()
 
 
   return (
@@ -33,8 +39,8 @@ function Home() {
                       </Card.Text>
 
                       <div className='d-flex align-items-center justify-content-between'>
-                        <Button variant="outline-danger" ><i className="fa-solid fa-heart"></i></Button>
-                        <Button variant="outline-success"><i className="fa-solid fa-cart-shopping"></i></Button>
+                        <Button variant="outline-danger" onClick={() => dispatch(addToWishListItem(item))} ><i className="fa-solid fa-heart"></i></Button>
+                        <Button variant="outline-success" onClick={() => dispatch(addToCart(item))}  ><i className="fa-solid fa-cart-shopping"></i></Button>
                       </div>
 
                     </Card.Body>
