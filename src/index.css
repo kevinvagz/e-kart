@@ -1,0 +1,17 @@
+.ekart-navbar {
+  background-color: #b892a3;
+}
+
+body {
+  background-image: linear-gradient(90deg, #39cbfb 0%, #1e4ea8 55%, #0a194d 100%);
+  background-attachment: fixed;
+}
+
+:root,
+[data-bs-theme="light"],
+[data-bs-theme="dark"] {
+  --bs-primary: #a58895;
+  --bs-primary-rgb: 165, 136, 149;
+  --bs-primary-bg: #a58895;
+  --bs-primary-border: #a58895;
+}
